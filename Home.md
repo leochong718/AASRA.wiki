@@ -1,0 +1,2 @@
+Welcome to the AASRA wiki!
+Small RNAs databases rapidly grew in recent years, with the lack of the alignment software utilized to the databases. AASRA is a comprehensive software designed for this, demonstrate much better sensitivity and specificity than the general genome alignment. The AASRA also show the advantages in comparison with other software packages. Moreover, we explored more detail in the sequencing data by using AASRA.
